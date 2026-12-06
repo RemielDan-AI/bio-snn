@@ -15,7 +15,7 @@
 ## 回滚
 
 ```powershell
-cd D:\Project\snn-audio
+cd <本仓库目录>
 git checkout 2c691bd -- dev docs        # 只回滚代码/文档
 # 或整体：
 git reset --hard 2c691bd

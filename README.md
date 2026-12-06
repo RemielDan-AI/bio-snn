@@ -78,12 +78,32 @@ h.learn("new.wav", ["新风声"], shots=10)
 | `docs/MULTILABEL-HEAD.md` | 多标签头部设计 |
 | `docs/GUST-AS-WIND.md` | 从已有录音里挖掘阵风样本 |
 
-## 数据说明
+## 训练数据说明（重要）
 
-ESC-50 与真实录音**不包含**在本仓库中（体积与版权原因）。
-复现训练需要自行下载 [ESC-50](https://github.com/karolpiczak/ESC-50) 到 `../audio-cnn/data/ESC-50-master`，
-并运行 `dev/build_esc_emb_v21.py` 重建嵌入缓存。
+**本仓库中所有模型都曾使用 ESC-50 数据集训练。**
+
+| 模型 | 训练数据 |
+|---|---|
+| `mel-hybrid-v21.pt`、`stream-hybrid-v19.pt` | ESC-50 全部 50 类 × 40 条（官方 5 折） |
+| `mixture-v20.pt` | ESC-50 合成两两混合 + 单源 |
+| `head-multilabel.pt` | ESC-50 特征 + 8 段真实录音的增量样本（ESC 50 类 + 6 个新增环境类） |
+
+ESC-50 由 Karol J. Piczak 发布，许可为 **CC BY-NC 3.0（署名-非商业性使用）**。
+使用这些模型时请遵守该许可，并引用：
+
+> Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification.
+> *Proceedings of the 23rd ACM International Conference on Multimedia*, 1015–1018.
+> https://github.com/karolpiczak/ESC-50
+
+**数据集与音频文件不包含在本仓库中**（体积与版权原因）。
+复现训练需自行下载 ESC-50 到 `../audio-cnn/data/ESC-50-master`，
+再运行 `dev/build_esc_emb_v21.py` 重建嵌入缓存。
 
 ## 许可
 
-代码仅供学习研究使用。ESC-50 数据集遵循其原始许可（CC BY-NC 3.0）。
+| 对象 | 许可 |
+|---|---|
+| **代码**（`dev/` 下全部脚本） | [MIT](LICENSE) |
+| **模型权重**（`models/*.pt`、`runs/*.npz`） | **CC BY-NC 3.0**（ESC-50 衍生作品，仅限非商业用途） |
+
+详见 [LICENSE](LICENSE)。

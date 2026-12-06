@@ -72,9 +72,9 @@ def main() -> None:
     Y, FOLD = np.array(Y), np.array(FOLD)
     print(f"评估样本 {len(X)} 条，官方折分布 {dict(zip(*np.unique(FOLD, return_counts=True)))}")
 
-    ns = load_snn(Path(r"D:\Project\audio-cnn\data\ESC-50-master"))
+    ns = load_snn(ROOT.parent / "audio-cnn" / "data" / "ESC-50-master")
     Net = ns["Net"]
-    temporal = load_temporal(Path(r"D:\Project\audio-cnn\data\ESC-50-master"))["temporal_feats"]
+    temporal = load_temporal(ROOT.parent / "audio-cnn" / "data" / "ESC-50-master")["temporal_feats"]
 
     t0 = time.time()
     net = Net(n_frames=40, tau_m=20.0, seed=args.seed)
