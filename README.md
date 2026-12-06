@@ -107,3 +107,32 @@ ESC-50 由 Karol J. Piczak 发布，许可为 **CC BY-NC 3.0（署名-非商业�
 | **模型权重**（`models/*.pt`、`runs/*.npz`） | **CC BY-NC 3.0**（ESC-50 衍生作品，仅限非商业用途） |
 
 代码见 [LICENSE](LICENSE)（MIT）；模型权重见 [LICENSE-MODELS.md](LICENSE-MODELS.md)（CC BY-NC 3.0）。
+
+## 如何引用
+
+如果这个项目对你的研究或工作有帮助，请引用：
+
+`ibtex
+@software{bio_snn_2026,
+  title  = {bio-snn: Spiking Neural Network Audio Recognition with Continual Learning},
+  author = {RemielDan-AI},
+  year   = {2026},
+  url    = {https://github.com/RemielDan-AI/bio-snn},
+  note   = {MIT (code) / CC BY-NC 3.0 (models)}
+}
+`
+
+模型由 ESC-50 训练得出，使用时请同时引用数据集：
+
+`ibtex
+@inproceedings{piczak2015esc,
+  title     = {ESC: Dataset for Environmental Sound Classification},
+  author    = {Piczak, Karol J.},
+  booktitle = {Proceedings of the 23rd ACM International Conference on Multimedia},
+  pages     = {1015--1018},
+  year      = {2015},
+  doi       = {10.1145/2733373.2806390}
+}
+`
+
+仓库根目录的 CITATION.cff 已包含上述信息，GitHub 会显示「Cite this repository」按钮。
