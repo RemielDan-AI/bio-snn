@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software or its pretrained models, please cite it as below."
+title: "bio-snn: Spiking Neural Network Audio Recognition with Continual Learning"
+abstract: >-
+  A seed-constructed spiking neural network (SNN) for environmental sound
+  recognition on ESC-50, with a frozen-backbone continual learning pipeline
+  (feature replay + expandable multilabel head) that learns a new sound class
+  from 5-10 samples in about three seconds without forgetting old classes.
+type: software
+authors:
+  - name: "RemielDan-AI"
+    website: "https://github.com/RemielDan-AI"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+license-url: "https://github.com/RemielDan-AI/bio-snn/blob/main/LICENSE"
+repository-code: "https://github.com/RemielDan-AI/bio-snn"
+url: "https://github.com/RemielDan-AI/bio-snn"
+keywords:
+  - spiking neural network
+  - audio classification
+  - continual learning
+  - environmental sound
+  - ESC-50
+  - multilabel classification
+  - neuromorphic
+references:
+  - type: article
+    title: "ESC: Dataset for Environmental Sound Classification"
+    authors:
+      - family-names: "Piczak"
+        given-names: "Karol J."
+    year: 2015
+    conference:
+      name: "Proceedings of the 23rd ACM International Conference on Multimedia"
+    pages: "1015-1018"
+    doi: "10.1145/2733373.2806390"
+    url: "https://github.com/karolpiczak/ESC-50"
+    notes: >-
+      Training data for all pretrained models in this repository.
+      Released under CC BY-NC 3.0 (non-commercial).
+preferred-citation:
+  type: software
+  title: "bio-snn: Spiking Neural Network Audio Recognition with Continual Learning"
+  authors:
+    - name: "RemielDan-AI"
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/RemielDan-AI/bio-snn"
+  license: MIT
