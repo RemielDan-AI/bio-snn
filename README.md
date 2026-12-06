@@ -106,4 +106,4 @@ ESC-50 由 Karol J. Piczak 发布，许可为 **CC BY-NC 3.0（署名-非商业�
 | **代码**（`dev/` 下全部脚本） | [MIT](LICENSE) |
 | **模型权重**（`models/*.pt`、`runs/*.npz`） | **CC BY-NC 3.0**（ESC-50 衍生作品，仅限非商业用途） |
 
-详见 [LICENSE](LICENSE)。
+代码见 [LICENSE](LICENSE)（MIT）；模型权重见 [LICENSE-MODELS.md](LICENSE-MODELS.md)（CC BY-NC 3.0）。

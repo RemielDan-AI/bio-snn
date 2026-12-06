@@ -19,20 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-关于训练好的模型（models/*.pt、runs/*.npz）
-
-The trained model weights in this repository were derived from the ESC-50
-dataset, which is licensed under Creative Commons Attribution-NonCommercial
-3.0 (CC BY-NC 3.0). Consequently:
-
-  · 本仓库的**代码**按上方 MIT 许可发布；
-  · 本仓库的**模型权重**属于 ESC-50 的衍生作品，**仅可用于非商业用途**，
-    并须遵守 CC BY-NC 3.0 的署名要求。
-
-引用：
-  Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification.
-  Proceedings of the 23rd ACM International Conference on Multimedia, 1015-1018.
-  https://github.com/karolpiczak/ESC-50
--------------------------------------------------------------------------------
